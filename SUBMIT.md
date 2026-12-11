@@ -40,4 +40,4 @@ Headline: 4 Dec was a launch flood — 98% of pools dead within a week; 11 Nov w
 - [x] Cohort data full + anomaly analysis written
 - [x] No key / no .env in repo (verified)
 - [ ] Submit the form on the Superteam listing (browser step — NOT done here)
-- [ ] (Optional) Confirm the Pages dashboard renders the cohort table once the Pages build finishes
+- [x] Pages dashboard confirmed live: status `built`, dashboard 200, cohort table present, app.js 200, data/survival.json 200 via Pages (verified 11 Dec ~14:29 WIB; first build briefly `errored`, second build `built`)
