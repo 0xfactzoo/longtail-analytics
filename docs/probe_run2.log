@@ -1,0 +1,32 @@
+[12_new_pools_nopage] HTTP 401 items=- bytes=216
+[13_new_pools_p1_repeat] HTTP 401 items=- bytes=216
+[14_trending_p2] HTTP 401 items=- bytes=216
+[15_pools_list_p1] HTTP 401 items=- bytes=216
+[16_networks_list] HTTP 401 items=- bytes=216
+[17_coins_markets] HTTP 200 items=- bytes=785
+[18_sol_market_chart] HTTP 200 items=- bytes=17283
+pool[0] top-level keys: ['attributes', 'id', 'relationships', 'type']
+relationships: {
+ "base_token": {
+  "data": {
+   "id": "solana_cx15KGFuvJUNgM7dDCRGcgfV98DrtenCtEhHsagpump",
+   "type": "token"
+  }
+ },
+ "quote_token": {
+  "data": {
+   "id": "solana_So11111111111111111111111111111111111111112",
+   "type": "token"
+  }
+ },
+ "dex": {
+  "data": {
+   "id": "pump-fun",
+   "type": "dex"
+  }
+ }
+}
+attributes keys: ['address', 'base_token_price_native_currency', 'base_token_price_quote_token', 'base_token_price_usd', 'fdv_usd', 'market_cap_usd', 'name', 'pool_created_at', 'price_change_percentage', 'quote_token_price_base_token', 'quote_token_price_native_currency', 'quote_token_price_usd', 'reserve_in_usd', 'transactions', 'volume_usd']
+dex distribution p1: {'pump-fun': 20}
+created range p1: 2026-12-11T06:12:22Z -> 2026-12-11T06:13:03Z
+DONE

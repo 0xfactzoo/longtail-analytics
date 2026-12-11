@@ -1,0 +1,587 @@
+{
+  "study": "Launchpad Survival Study \u2014 Solana",
+  "generated_at": "2026-12-11T06:46:12Z",
+  "data_quality": "full",
+  "data_quality_note": "PRO cohorts fetched with CoinGecko Analyst key via the custom.coingecko connector (surrogate auth, no raw key in any file); megafilter pool_created_hour_min/max windows, 1 page/hour stratified sample, max 480 pools/cohort; no checks filter. Birth cohort 2026-12-11 remains the Fase 1 sample (40 pools).",
+  "cohorts": {
+    "birth_2026-12-11": {
+      "definition": "Pools created 11 Dec 2026 06:12-06:15 UTC (birth snapshot)",
+      "summary": {
+        "n_pools": 40,
+        "dex_distribution": {
+          "pump-fun": 37,
+          "meteora-damm-v2": 1,
+          "pumpswap": 2
+        },
+        "median_reserve_usd": 1711.7064,
+        "reserve_lt_100_usd": 8,
+        "volume_24h_zero": 0
+      },
+      "survival_day7_pct": null,
+      "survival_day30_pct": null,
+      "survival_note": "Cannot be measured until the cohort ages; needs Analyst key for historical cohorts."
+    },
+    "day7_2026-12-04": {
+      "definition": "Solana pools created 2026-12-04 (UTC), sampled 1 page/hour via megafilter (sort=pool_created_at_desc, no checks filter); ALIVE at day 7 = reserve_in_usd >= $100 AND volume_24h > $0.",
+      "n_pools": 460,
+      "n_alive": 9,
+      "survival_day7_pct": 1.96,
+      "dex_distribution": {
+        "pumpswap": 34,
+        "pump-fun": 360,
+        "raydium-clmm": 3,
+        "meteora-damm-v2": 30,
+        "meteora-dbc": 18,
+        "meteora-dlmm-pro": 1,
+        "raydium": 1,
+        "manifest": 1,
+        "bags-fm": 2,
+        "raydium-launchlab": 6,
+        "stonkfun": 4
+      },
+      "per_dex": {
+        "pumpswap": {
+          "n_pools": 34,
+          "alive": 2,
+          "survival_pct": 5.88
+        },
+        "pump-fun": {
+          "n_pools": 360,
+          "alive": 4,
+          "survival_pct": 1.11
+        },
+        "raydium-clmm": {
+          "n_pools": 3,
+          "alive": 2,
+          "survival_pct": 66.67
+        },
+        "meteora-damm-v2": {
+          "n_pools": 30,
+          "alive": 0,
+          "survival_pct": 0.0
+        },
+        "meteora-dbc": {
+          "n_pools": 18,
+          "alive": 0,
+          "survival_pct": 0.0
+        },
+        "meteora-dlmm-pro": {
+          "n_pools": 1,
+          "alive": 0,
+          "survival_pct": 0.0
+        },
+        "raydium": {
+          "n_pools": 1,
+          "alive": 1,
+          "survival_pct": 100.0
+        },
+        "manifest": {
+          "n_pools": 1,
+          "alive": 0,
+          "survival_pct": 0.0
+        },
+        "bags-fm": {
+          "n_pools": 2,
+          "alive": 0,
+          "survival_pct": 0.0
+        },
+        "raydium-launchlab": {
+          "n_pools": 6,
+          "alive": 0,
+          "survival_pct": 0.0
+        },
+        "stonkfun": {
+          "n_pools": 4,
+          "alive": 0,
+          "survival_pct": 0.0
+        }
+      },
+      "fetch_errors": []
+    },
+    "day30_2026-11-11": {
+      "definition": "Solana pools created 2026-11-11 (UTC), sampled 1 page/hour via megafilter (sort=pool_created_at_desc, no checks filter); ALIVE at day 30 = reserve_in_usd >= $100 AND volume_24h > $0.",
+      "n_pools": 417,
+      "n_alive": 76,
+      "survival_day30_pct": 18.23,
+      "dex_distribution": {
+        "pumpswap": 199,
+        "pump-fun": 148,
+        "raydium": 30,
+        "meteora-damm-v2": 10,
+        "stonkfun": 5,
+        "meteora": 8,
+        "bags-fm": 1,
+        "manifest": 3,
+        "raydium-clmm": 6,
+        "meteora-dbc": 1,
+        "raydium-launchlab": 4,
+        "orca": 2
+      },
+      "per_dex": {
+        "pumpswap": {
+          "n_pools": 199,
+          "alive": 28,
+          "survival_pct": 14.07
+        },
+        "pump-fun": {
+          "n_pools": 148,
+          "alive": 27,
+          "survival_pct": 18.24
+        },
+        "raydium": {
+          "n_pools": 30,
+          "alive": 3,
+          "survival_pct": 10.0
+        },
+        "meteora-damm-v2": {
+          "n_pools": 10,
+          "alive": 3,
+          "survival_pct": 30.0
+        },
+        "stonkfun": {
+          "n_pools": 5,
+          "alive": 2,
+          "survival_pct": 40.0
+        },
+        "meteora": {
+          "n_pools": 8,
+          "alive": 4,
+          "survival_pct": 50.0
+        },
+        "bags-fm": {
+          "n_pools": 1,
+          "alive": 0,
+          "survival_pct": 0.0
+        },
+        "manifest": {
+          "n_pools": 3,
+          "alive": 0,
+          "survival_pct": 0.0
+        },
+        "raydium-clmm": {
+          "n_pools": 6,
+          "alive": 6,
+          "survival_pct": 100.0
+        },
+        "meteora-dbc": {
+          "n_pools": 1,
+          "alive": 1,
+          "survival_pct": 100.0
+        },
+        "raydium-launchlab": {
+          "n_pools": 4,
+          "alive": 0,
+          "survival_pct": 0.0
+        },
+        "orca": {
+          "n_pools": 2,
+          "alive": 2,
+          "survival_pct": 100.0
+        }
+      },
+      "fetch_errors": []
+    }
+  },
+  "pools": [
+    {
+      "pool_address": "DfVsNY9hVM8iHizmL1HcoD3guc2QornDYCnaVtusmPSM",
+      "name": "TOAD / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:13:03Z",
+      "reserve_usd": 1282.79135725998,
+      "volume_24h_usd": 9.8166507661,
+      "fdv_usd": 3234.879226,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "27G1DpazwH2uQVrBa3bJqHLXfv2poiWunsgLfBjZKUhC",
+      "name": "EVIL / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:13:02Z",
+      "reserve_usd": 1283.86259099293,
+      "volume_24h_usd": 11.3445325149,
+      "fdv_usd": 3237.578992,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "3gExUiVf7GTF7mXut1QUuQa3u3Swaw4re1RjzcSzBoin",
+      "name": "GNB / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:13:01Z",
+      "reserve_usd": 1280.0005,
+      "volume_24h_usd": 4.0315216229,
+      "fdv_usd": 3227.713066,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "J8AVxqg79RxMbppjutPvX4FfUWfcKsSHHGPa5CRk8Jrw",
+      "name": "Alfred / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:57Z",
+      "reserve_usd": 3917.7269,
+      "volume_24h_usd": 219.4676577449,
+      "fdv_usd": 9575.440086,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "5ig9UErKgtiQyQawX4wdicUAowmE7ZBFDy7HtnQfcGra",
+      "name": "XCAT / SPCX",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:54Z",
+      "reserve_usd": 2697.2974,
+      "volume_24h_usd": 525.8962035385,
+      "fdv_usd": 3457.07606,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "6LsQ42Xz2uVLir25BxMuU8h6bj17BEj6eGKb5HZH6iG3",
+      "name": "MCH / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:50Z",
+      "reserve_usd": 288.7952,
+      "volume_24h_usd": 146.6872224145,
+      "fdv_usd": 872.4287974,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "5opppxSHDQiEkXttMS93jfqpUzmWXABN7EEHJjyZmx5J",
+      "name": "KANG / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:49Z",
+      "reserve_usd": 889.953,
+      "volume_24h_usd": 83.265990747,
+      "fdv_usd": 2346.028922,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "ErpTEjLNkWyMeFttBK5gx8Wys3hYkMQ2SFmovYz5yTf5",
+      "name": "Saurin / SPCX",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:49Z",
+      "reserve_usd": 2754.0498,
+      "volume_24h_usd": 220.797242178,
+      "fdv_usd": 3488.859175,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "47o1eUqgyMbPBVkifgzQXD8y4M7Z2AhVGnFKAbiZ1AbY",
+      "name": "RICH / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:47Z",
+      "reserve_usd": 1277.15293176465,
+      "volume_24h_usd": 2.2678878046,
+      "fdv_usd": 1610.330263,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "BB3ZQyEUj4Pqo1mRFh9vHF7hC82w6mcaKizFs9UYhzAF",
+      "name": "Starknet / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:46Z",
+      "reserve_usd": 1711.7064,
+      "volume_24h_usd": 311.7196440217,
+      "fdv_usd": 2225.439578,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "GWfw9RA148oxnFV2jVxc6GuTy2cDn6QQTfRhyq6HbyZJ",
+      "name": "NGR / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:41Z",
+      "reserve_usd": 1278.33608965234,
+      "volume_24h_usd": 3.8686225489,
+      "fdv_usd": 1611.822077,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "5WjTSBmSJ7fEp5hra6rxjdewtLR5eNtEQzvqXZAnDc4k",
+      "name": "XCAT / SPCX",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:40Z",
+      "reserve_usd": 2509.97212697493,
+      "volume_24h_usd": 74.1235632533,
+      "fdv_usd": 3164.761224,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "HjCdJtx75tjDHfVDcLTiLLoxKBvDEhrzFgWSS81ck8C5",
+      "name": "KANG / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:32Z",
+      "reserve_usd": 1759.8418,
+      "volume_24h_usd": 19.8158032556,
+      "fdv_usd": 4446.113614,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "AfwoNQafbq7C5MB1agYcPKB7QHG2EhsaJLUVaGcf8ysA",
+      "name": "RZLR / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:30Z",
+      "reserve_usd": 1016.4867,
+      "volume_24h_usd": 179.8394764427,
+      "fdv_usd": 2573.40372,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "754nW1MyD8SueN4jSdg32U5kWYYG6uBaRZwCPBQ2ghgy",
+      "name": "$HAVOC / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:29Z",
+      "reserve_usd": 844.4176,
+      "volume_24h_usd": 1021.8622273489,
+      "fdv_usd": 1771.345565,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "JDpu8EMMMA1vKw6DJYCp1by3j8sRZhreKsVDLP1XjQJU",
+      "name": "SOLucky / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:26Z",
+      "reserve_usd": 3700.4906,
+      "volume_24h_usd": 2427.1098869051,
+      "fdv_usd": 7839.680333,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "D35TSPTQbABktMuroPqwSSkC6h1nNxaHbhQ9pdzWXQeD",
+      "name": "INU / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:26Z",
+      "reserve_usd": 1397.3881,
+      "volume_24h_usd": 367.9430510418,
+      "fdv_usd": 1766.872177,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "4cxVJv3tZg2NjDcqx2RbP367xrYC8JDtUquA7mQMjmYH",
+      "name": "RBOSS / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:26Z",
+      "reserve_usd": 336.0793,
+      "volume_24h_usd": 1488.0206646759,
+      "fdv_usd": 1288.0403012,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "63BuyDn5ERfyZfQurmVfM3ApuU4ntCBFQyu1ktvp189v",
+      "name": "COMM / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:25Z",
+      "reserve_usd": 2241.2247,
+      "volume_24h_usd": 1632.5800831676,
+      "fdv_usd": 3187.792023,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "3WaYRNmEvWqRXQEFkK76ZJkLn4oRkG9eQX3BkHprRgUy",
+      "name": "uinhim / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:12:22Z",
+      "reserve_usd": 2203.4895,
+      "volume_24h_usd": 78.9404353376,
+      "fdv_usd": 5629.121872,
+      "source": "coingecko-new_pools"
+    },
+    {
+      "pool_address": "2P52Fs1yHRa3bpdJjCw2AKtYFSS7xUq81aY6QquzLgNZ",
+      "name": "KAI / SOL",
+      "dex_id": "meteora-damm-v2",
+      "created_at": "2026-12-11T06:15:09Z",
+      "reserve_usd": null,
+      "volume_24h_usd": 29.8234763513,
+      "fdv_usd": 1173114.721,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "BeRte2SvCdPLdVCftLQJYTKmnHhMj8zMd1XSJezzNCGT",
+      "name": "mmrich / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:15:08Z",
+      "reserve_usd": null,
+      "volume_24h_usd": 1.4782482759,
+      "fdv_usd": 3244.183212,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "4cLWkoCxZRUMyYZ9skh6R9Y3qeZDeb5FXTa52DqXBUFL",
+      "name": "RZLR / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:15:07Z",
+      "reserve_usd": null,
+      "volume_24h_usd": 59.9888741241,
+      "fdv_usd": 5960.227028,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "HYUKLRPkJvbXybEU6294cLTSJLzTbLUk4EzDU1cLHqr6",
+      "name": "CCR / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:15:04Z",
+      "reserve_usd": null,
+      "volume_24h_usd": 24.4639807285,
+      "fdv_usd": 4456.211754,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "AtqMjKCnt8QTT8HJfvQpT4tA5m77fH8bx4bFWL3eKmWq",
+      "name": "AGENT / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:15:04Z",
+      "reserve_usd": null,
+      "volume_24h_usd": 258.8123597281,
+      "fdv_usd": 2816.479635,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "5n5cFNMMSG3UoaM8Go3MAHGMhUMhEfHoJod89fuAS3qf",
+      "name": "SOLucky / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:15:04Z",
+      "reserve_usd": null,
+      "volume_24h_usd": 113.1916685181,
+      "fdv_usd": 1977.164915,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "CcmtBdbva8TuemumTigEWfGGfRJYSggmPy57DV2KAct",
+      "name": "MONY / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:59Z",
+      "reserve_usd": null,
+      "volume_24h_usd": 5.2983601033,
+      "fdv_usd": 4097.794582,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "B3EsRuzhebptFdZt7n26ruJYCTrshbuYHZqLpJ3DEAHo",
+      "name": "BTCFUD / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:58Z",
+      "reserve_usd": null,
+      "volume_24h_usd": 4.1142635048,
+      "fdv_usd": 4440.778252,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "CtUqAwaFA9mgLAKLr7k786w31eAwVipdpN8FFzTHaPbx",
+      "name": "100K MC / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:49Z",
+      "reserve_usd": 3399.06744342044,
+      "volume_24h_usd": 214.44202176,
+      "fdv_usd": 9242.464994,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "5T6MPvc5uDYciz52BoJSe6cuyNC2JuHwtGAzkQCDcRkq",
+      "name": "BACKPAY / SOL",
+      "dex_id": "pumpswap",
+      "created_at": "2026-12-11T06:14:48Z",
+      "reserve_usd": 19877.6755591334,
+      "volume_24h_usd": 99.6623775515,
+      "fdv_usd": 10132.95147,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "615giXsv3HkuhJG8tyejH93HzXRs27ggZBZiPXi1i1wF",
+      "name": "RZLR / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:42Z",
+      "reserve_usd": 1407.5414,
+      "volume_24h_usd": 17.9159531835,
+      "fdv_usd": 3970.330544,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "E5RwPWDEPBkLffJiJHx9xt37GXTZo3MKGG2cEfF4ndms",
+      "name": "MOONCAT / SOL",
+      "dex_id": "pumpswap",
+      "created_at": "2026-12-11T06:14:42Z",
+      "reserve_usd": 12465.2912718026,
+      "volume_24h_usd": 380.8864329197,
+      "fdv_usd": 12281.55935,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "CAUcg2BU2GGR36AgnLmqmtqT71UpzPtFye6yZKRwesSD",
+      "name": "FOMOCAT / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:41Z",
+      "reserve_usd": 500.03064371849,
+      "volume_24h_usd": 4.6856664496,
+      "fdv_usd": 950.0838648,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "5NS95oEea2WY17yQMKXANHfVqaqJXiGFiqBWtJAwrE8",
+      "name": "SOLucky / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:37Z",
+      "reserve_usd": 2507.48870494611,
+      "volume_24h_usd": 288.4318851437,
+      "fdv_usd": 3777.295415,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "F4kE5CQp8UwXyB1gEZq4762oURcrgDjHpJcSbW1LnrMB",
+      "name": "Starknet / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:30Z",
+      "reserve_usd": 1518.9821,
+      "volume_24h_usd": 597.1378457874,
+      "fdv_usd": 1920.069153,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "88RrEW5dhUzQevgmDX3i7fXZ83V5yuNMGs9vfZ67Ucp9",
+      "name": "$payday / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:30Z",
+      "reserve_usd": 477.042563556077,
+      "volume_24h_usd": 109.8848540235,
+      "fdv_usd": 1089.8731604,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "HvfGeLwE4zpXMycF1GXGrY7G3N9cYCKjTDFqz8PZW32F",
+      "name": "OTTER / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:28Z",
+      "reserve_usd": 806.3084,
+      "volume_24h_usd": 274.4729145184,
+      "fdv_usd": 536.9078214,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "HJMTubJLUkXk4w846xxsZQadnwyqMZaAKjZ6FbZhW5Gg",
+      "name": "ch / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:21Z",
+      "reserve_usd": 4946.0799,
+      "volume_24h_usd": 130.460964221,
+      "fdv_usd": 12589.414674,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "6YfE9WyRUfwd1Xn4nChDEi1qsjQXquiNb9aKYdwzExhC",
+      "name": "XCAT / SPCX",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:21Z",
+      "reserve_usd": 2839.40159828417,
+      "volume_24h_usd": 1117.5016658723,
+      "fdv_usd": 3605.293698,
+      "source": "geckoterminal-new_pools"
+    },
+    {
+      "pool_address": "5LCKwJ2TYeBSRR9mHbbaeswtfwPQj5nZz1ELSzG7hau5",
+      "name": "RZLR / SOL",
+      "dex_id": "pump-fun",
+      "created_at": "2026-12-11T06:14:19Z",
+      "reserve_usd": 2472.3719,
+      "volume_24h_usd": 26.4305528826,
+      "fdv_usd": 8709.356878,
+      "source": "geckoterminal-new_pools"
+    }
+  ]
+}

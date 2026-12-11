@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launchpad Survival Study — Solana</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Launchpad Survival Study</h1>
+  <p class="sub">Which Solana launchpads actually keep their pools alive? Birth cohorts measured without survivorship bias — dead pools are counted, not silently dropped.</p>
+  <p id="quality" class="banner">Loading data…</p>
+</header>
+<main>
+  <section class="insight">
+    <h2>The headline</h2>
+    <p class="big" id="headline">Loading…</p>
+    <p class="note">Survival isn't about age — it's about which day you were born into, and whether anyone ever traded you at all. Full reasoning: <a href="../docs/anomaly-analysis.md">docs/anomaly-analysis.md</a>.</p>
+  </section>
+
+  <section>
+    <h2>Survival by cohort</h2>
+    <p class="note">ALIVE = reserve ≥ $100 <em>and</em> 24h volume &gt; $0 at that age. Cohorts are labelled by <strong>birth date + age</strong> — never compare "day 7 vs day 30" without the dates, because they are different birth days.</p>
+    <table id="cohort-table">
+      <thead><tr><th>Cohort (born → measured)</th><th>Pools</th><th>Alive</th><th>Survival</th><th>95% CI (Wilson)</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Survival by launchpad</h2>
+    <p>
+      <label for="dex-filter">Filter: </label>
+      <select id="dex-filter"><option value="all">All launchpads</option></select>
+      <span class="note" id="dex-note"></span>
+    </p>
+    <div id="dex-chart"></div>
+    <p class="note">Small cells move between independent runs — rates with n &lt; 10 are flagged unstable. Two independent fetches (run 1 vs run 2) agreed on the headline within 0.4pp; per-DEX small-n cells did not always agree.</p>
+  </section>
+
+  <section>
+    <h2>Why day 30 "beats" day 7 — the decomposition</h2>
+    <p class="note">The gap is the <strong>volume</strong> leg, not the reserve leg. Reserve barely discriminates: median reserve is ~$1,300 in <em>both</em> cohorts — that is pump.fun bonding-curve accounting, not withdrawable liquidity.</p>
+    <div id="decomp"></div>
+    <table id="decomp-table">
+      <thead><tr><th>Leg</th><th>Born 4 Dec (day 7)</th><th>Born 11 Nov (day 30)</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>The flood behind the gap</h2>
+    <p class="note">Minute-of-hour of <code>pool_created_at</code> in the raw samples. On 4 Dec the latest 20 pools of every hour were all created within ~2 minutes (≥20 launches/minute); on 11 Nov they spread across the whole hour (~0.3/minute). December is a launch flood; 11 Nov was quiet. A flood denominator is full of stillborn pools — that is what dilutes the Dec-4 rate.</p>
+    <div id="flood"></div>
+    <p class="note" id="sol-note"></p>
+  </section>
+
+  <section>
+    <h2>Birth cohort — DEX mix</h2>
+    <div id="dex-bars"></div>
+    <p class="note" id="cohort-stats"></p>
+  </section>
+
+  <section>
+    <h2>Latest pools in the birth cohort</h2>
+    <table id="pools-table">
+      <thead><tr><th>Pool</th><th>DEX</th><th>Created (UTC)</th><th>Reserve $</th><th>Vol 24h $</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Methodology (survivorship-bias-free)</h2>
+    <ol>
+      <li>Pools are sampled by <em>creation date</em> (birth cohorts), not by current listings — dead pools are included, so the rate is not inflated by only looking at survivors.</li>
+      <li>Each pool is re-checked at age 7 and 30 days via its current <code>reserve_in_usd</code> and 24h volume from the CoinGecko API.</li>
+      <li>Launchpad attribution uses the pool's DEX id (<code>pump-fun</code>, <code>pumpswap</code>, <code>raydium</code>, <code>meteora</code>, <code>orca</code>, …). DEX id is current (11 Dec), not at birth — a Nov-11 pump-fun pool that graduated counts as pumpswap today (see anomaly analysis §3 H1).</li>
+      <li>Each birth day is sampled as 24 hour slices via megafilter (<code>pool_created_hour_min/max</code> windows, 1 page of 20 pools each, <code>sort=pool_created_at_desc</code>, no checks filter). On flood days this samples only the tail minutes of each hour — a known, disclosed limitation (§4 of the anomaly analysis).</li>
+      <li>Scores and survival labels are computed by us, not CoinGecko fields. Two independent runs (different auth paths, minutes apart) reproduced the headline within 0.4pp.</li>
+    </ol>
+    <p class="note">Data: CoinGecko API (Analyst key via megafilter). GeckoTerminal is used only as a fallback for the birth snapshot. Full historical cohorts require the CoinGecko Analyst key; see README. Analysis: <a href="../docs/anomaly-analysis.md">docs/anomaly-analysis.md</a>.</p>
+  </section>
+</main>
+<footer>
+  <p>Built for the Superteam × CoinGecko Long Tail hackathon (Analytics, Data &amp; Media track). Data: CoinGecko API. Shareable insight: "4 Dec was a 30–60× launch flood and 98% of its pools died in a week; quiet 11 Nov still had 18% trading at day 30."</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

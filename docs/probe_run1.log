@@ -1,0 +1,18 @@
+[01_ping] HTTP 200 bytes=34
+[02_new_pools_p1] HTTP 200 bytes=32380
+  new_pools p1: 20 pools
+    - solana_DfVsNY9hVM8iHizmL1HcoD3guc2QornDYCnaVtusmPSM dex=None created=2026-12-11T06:13:03Z reserve_usd=1282.79135725998 vol24=9.8166507661 name=TOAD / SOL
+    - solana_27G1DpazwH2uQVrBa3bJqHLXfv2poiWunsgLfBjZKUhC dex=None created=2026-12-11T06:13:02Z reserve_usd=1283.86259099293 vol24=11.3445325149 name=EVIL / SOL
+    - solana_3gExUiVf7GTF7mXut1QUuQa3u3Swaw4re1RjzcSzBoin dex=None created=2026-12-11T06:13:01Z reserve_usd=1280.0005 vol24=4.0315216229 name=GNB / SOL
+[03_new_pools_p2] HTTP 401 bytes=216
+[04_trending_pools] HTTP 200 bytes=33350
+  trending_pools: 20 pools
+[05_wsol_info] HTTP 401 bytes=216
+[06_wsol_top_pools] HTTP 401 bytes=216
+[07_simple_price] HTTP 200 bytes=24
+  simple_price: {'solana': {'usd': 57.45}}
+[08_megafilter_no_key] HTTP 401 bytes=216
+[09_top_holders_no_key] HTTP 401 bytes=216
+[10_pool_detail] HTTP 401 bytes=216
+[11_pool_ohlcv_day7] HTTP 401 bytes=216
+DONE. Raw responses di data/probe_raw/

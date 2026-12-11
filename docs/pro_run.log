@@ -1,0 +1,32 @@
+PRO mode: Analyst key present, fetching cohorts via megafilter.
+  ping: HTTP 200 (V3) To the Moon!
+  cohort day7_2026-12-04 ...
+    n=460 alive=10 survival=2.17% errors=0
+  cohort day30_2026-11-11 ...
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+  ERROR URLError on /onchain/pools/megafilter?networks=solana&page=1&pool_create...: <urlopen error Tunnel connection failed: 403 Forbidden>
+    n=260 alive=36 survival=13.85% errors=8
+PRO DONE -> data/survival.json (data_quality=partial)

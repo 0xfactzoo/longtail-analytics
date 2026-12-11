@@ -1,0 +1,8 @@
+key present: True key len: 27
+base: https://pro-api.coingecko.com/api/v3
+ping: 200 (V3) To the Moon!
+hour slice 2026-12-04 12:00-13:00 UTC -> pool_created_hour_min=161 max=163 (now=2026-12-11T06:34:31.534587+00:00)
+megafilter WITH good_gt_score: HTTP 200 pools=1
+  first: created=2026-12-04T13:22:07Z reserve=257528.9251 vol24=146858.057950374 name=GOTF / SOL
+megafilter WITHOUT checks: HTTP 200 pools=20
+  first: created=2026-12-04T13:33:59Z reserve=5.5389 vol24=0.0 name=INUX / SOL

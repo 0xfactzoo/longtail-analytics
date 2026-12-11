@@ -1,0 +1,13 @@
+TOPUP day30 2026-11-11 hours [15, 16, 17, 18, 19, 20, 21, 22] — 2026-12-11T06:40:10.536001+00:00
+ping: HTTP 200
+existing pools: 260
+  hour 15: +20 pools (raw page 20)
+  hour 16: +20 pools (raw page 20)
+  hour 17: +20 pools (raw page 20)
+  hour 18: +20 pools (raw page 20)
+  hour 19: +20 pools (raw page 20)
+  hour 20: +20 pools (raw page 20)
+  hour 21: +20 pools (raw page 20)
+  hour 22: +20 pools (raw page 20)
+RESULT day30: n=420 alive=75 survival=17.86% errors=[]
+data_quality now: full

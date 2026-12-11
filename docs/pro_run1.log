@@ -1,0 +1,10 @@
+ping: HTTP 200
+cohort day7_2026-12-04 ...
+  n=460 alive=9 survival=1.96% errors=0
+  enrich sample n=10 detail200=10 token_info200=0 ohlcv200=10
+cohort day30_2026-11-11 ...
+  n=417 alive=76 survival=18.23% errors=0
+  enrich sample n=10 detail200=10 token_info200=0 ohlcv200=10
+PRO DONE -> data/survival.json (data_quality=full)
+day7_2026-12-04 n= 10 detail200= 10 token_info200= 10 ohlcv200= 10 gt_scores= [38.961038961038966, 13.506493506493507, 45.45454545454545]
+day30_2026-11-11 n= 10 detail200= 10 token_info200= 10 ohlcv200= 10 gt_scores= [44.15584415584416, 42.857142857142854, 22.857142857142858]
